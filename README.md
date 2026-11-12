@@ -2,7 +2,7 @@
 ### Modern Classic Piano Solo Original Songs - 12 Words of Flowers - Sheet Music 
 <img src="flowers.png" width="500px">
 
-- [公開用ページ https://misuz.github.io/sheetmusic/](https://misuz.github.io/sheetmusic/)
+- [公開用ページ https://misuz.github.io/](https://misuz.github.io/)
 - [こちらに簡単な解説 note](https://note.com/seewheniseeyou/n/n7da0275712bd?sub_rt=share_b)がありますので合わせてご覧いただけると嬉しいです。
 - クラシックに全く興味なかった私がクラシックピアノを弾くようになり、何百年も後の人達が自分の作品を弾き継いでくれるのってなんか素敵だなあと思って細々と作っていた曲を残すことにしました。目標は百年後のピアノ発表会で子供達が定番曲として弾いてくれるピアノソナタを一曲残すことです。花の名前を付けているのは、その花を見たときに曲を思い出してくれるといいなあという思いからです。曲のイメージにあった花言葉を持つ花を選んでいます。
 - ジャンル的には「現代クラシック」になるのかなと思いますが、前衛的な要素は全く無く作曲技法としてはバロックから古典派（ベートーヴェン時代）もしくはロマン派前期（ショパン時代）で、とても保守的な曲ばかりと思います。[POPS曲も作ってきましたが](#jpops)クラシックにこだわっているのは百年単位で残る普遍性があるからです。
